@@ -18,7 +18,7 @@ Thanks for visiting!
 ```text
 🌞 Morning                1613 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 🌆 Daytime                15278 commits       ██████░░░░░░░░░░░░░░░░░░░   24.12 % 
-🌃 Evening                33806 commits       █████████████░░░░░░░░░░░░   53.38 % 
+🌃 Evening                33808 commits       █████████████░░░░░░░░░░░░   53.38 % 
 🌙 Night                  12635 commits       █████░░░░░░░░░░░░░░░░░░░░   19.95 % 
 ```
 📅 **I'm Most Productive on Saturday** 
@@ -27,7 +27,7 @@ Thanks for visiting!
 Monday                   7927 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.52 % 
 Tuesday                  9097 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
 Wednesday                8927 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.10 % 
-Thursday                 8236 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Thursday                 8238 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
 Friday                   7443 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
 Saturday                 12050 commits       █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
 Sunday                   9652 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
@@ -40,11 +40,11 @@ Sunday                   9652 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-TypeScript               35 mins             █████████░░░░░░░░░░░░░░░░   36.81 % 
-XML                      22 mins             ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
-HTML                     16 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
-JSON                     12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-Bash                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+XML                      22 mins             ███████████░░░░░░░░░░░░░░   44.64 % 
+HTML                     16 mins             ████████░░░░░░░░░░░░░░░░░   32.50 % 
+JSON                     4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.71 % 
+JavaScript               4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+TypeScript               1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 ```
 
 **I Mostly Code in PHP** 

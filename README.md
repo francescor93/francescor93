@@ -13,6 +13,40 @@ Below are some stats for you curious guys; also check out [my website](https://w
 Thanks for visiting!
 
 <!--START_SECTION:waka-->
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                1289 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+🌆 Daytime                13309 commits       ██████░░░░░░░░░░░░░░░░░░░   24.85 % 
+🌃 Evening                27475 commits       █████████████░░░░░░░░░░░░   51.31 % 
+🌙 Night                  11477 commits       █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+```
+📅 **I'm Most Productive on Saturday** 
+
+```text
+Monday                   7392 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Tuesday                  7734 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+Wednesday                6922 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+Thursday                 6652 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Friday                   6337 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
+Saturday                 10061 commits       █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Sunday                   8452 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/Rome
+
+💬 Programming Languages: 
+Python                   1 hr 23 mins        █████████████░░░░░░░░░░░░   50.18 % 
+TypeScript               25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+Blade Template           11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+JSON                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+XML                      11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+```
+
 **I Mostly Code in PHP** 
 
 ```text

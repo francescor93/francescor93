@@ -40,11 +40,11 @@ Sunday                   8452 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Python                   1 hr 23 mins        █████████████░░░░░░░░░░░░   50.18 % 
-TypeScript               25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-Blade Template           11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
-JSON                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
-XML                      11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Python                   1 hr 23 mins        ██████████████████░░░░░░░   71.21 % 
+XML                      11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+JavaScript               9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Text                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.76 % 
+PHP                      4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
 ```
 
 **I Mostly Code in PHP** 

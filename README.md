@@ -40,8 +40,7 @@ Sunday                   9193 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-Text                     0 secs              █████████████████████░░░░   83.81 % 
-HTML                     0 secs              ████░░░░░░░░░░░░░░░░░░░░░   16.19 % 
+Text                     0 secs              █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in PHP** 

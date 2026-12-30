@@ -16,21 +16,21 @@ Thanks for visiting!
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1552 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
-🌆 Daytime                15380 commits       ██████░░░░░░░░░░░░░░░░░░░   24.63 % 
-🌃 Evening                32647 commits       █████████████░░░░░░░░░░░░   52.29 % 
-🌙 Night                  12858 commits       █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
+🌞 Morning                1603 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+🌆 Daytime                15747 commits       ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+🌃 Evening                33670 commits       █████████████░░░░░░░░░░░░   52.52 % 
+🌙 Night                  13090 commits       █████░░░░░░░░░░░░░░░░░░░░   20.42 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   8609 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Tuesday                  9019 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
-Wednesday                8286 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
-Thursday                 7830 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
-Friday                   7367 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Saturday                 11678 commits       █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-Sunday                   9648 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.45 % 
+Monday                   8770 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+Tuesday                  9259 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+Wednesday                8578 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+Thursday                 8078 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+Friday                   7562 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Saturday                 11998 commits       █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+Sunday                   9865 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
 ```
 
 
@@ -40,9 +40,11 @@ Sunday                   9648 commits        ████░░░░░░░�
 🕑︎ Time Zone: Europe/Rome
 
 💬 Programming Languages: 
-HTML                     25 mins             █████████████████████░░░░   84.02 % 
-TypeScript               3 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
-JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+PHP                      19 mins             ███████████░░░░░░░░░░░░░░   42.34 % 
+HTML                     10 mins             ██████░░░░░░░░░░░░░░░░░░░   22.45 % 
+JSON                     6 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+INI                      4 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
+Bash                     2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
 ```
 
 **I Mostly Code in PHP** 
